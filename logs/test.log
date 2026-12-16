@@ -1,0 +1,27 @@
+
+> Bloodboy@0.1.0 test
+> vitest run
+
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+
+ RUN  v2.1.8 /home/alek/.spur/worktrees/bloodboy/bb-030c
+
+ ✓ src/db/models/document/document.duplicates.test.ts (8 tests) 148ms
+ ✓ src/db/models/formula/formula.utils.test.ts (21 tests) 107ms
+ ✓ src/openai/ai.utils.test.ts (6 tests) 60ms
+ ✓ src/utils/preservedAiKeys.test.ts (6 tests) 54ms
+ ✓ src/googleDrive/googleDriveBackup.service.test.ts (4 tests) 1903ms
+   ✓ google drive backup service > does not start Google OAuth during non-interactive sync 1385ms
+ ✓ src/openai/gemini.client.test.ts (2 tests) 492ms
+   ✓ gemini client > sends an inline image with JSON output and medium thinking 420ms
+ ✓ src/openai/openai.client.test.ts (2 tests) 292ms
+ ✓ src/openai/anthropic.client.test.ts (3 tests) 649ms
+   ✓ anthropic client > sends a browser-safe vision request and returns the JSON text 509ms
+ ✓ src/utils/ucum/convertUniversal.test.ts (1151 tests) 3182ms
+
+ Test Files  9 passed (9)
+      Tests  1203 passed (1203)
+   Start at  11:20:33
+   Duration  12.19s (transform 10.42s, setup 0ms, collect 23.34s, tests 6.89s, environment 51ms, prepare 9.17s)
+

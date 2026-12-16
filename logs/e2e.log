@@ -1,0 +1,26 @@
+
+> Bloodboy@0.1.0 e2e
+> playwright test --workers=1 --timeout=90000 --retries=1 --trace=on --output=/home/alek/.spur/session-artifacts/bb-030c/pr-16-qa-0abcb47/playwright-results
+
+
+Running 13 tests using 1 worker
+
+(node:722450) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:722450) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › e2e/ai-provider.spec.ts:112:1 › extracts with a Claude API key (45.5s)
+  ✓   2 [chromium] › e2e/ai-provider.spec.ts:153:1 › extracts with an OpenAI API key and the default model (38.9s)
+  ✓   3 [chromium] › e2e/ai-provider.spec.ts:173:1 › extracts with an OpenRouter API key and a chosen model (40.4s)
+  ✓   4 [chromium] › e2e/ai-provider.spec.ts:199:1 › extracts with a Gemini API key (43.4s)
+  ✓   5 [chromium] › e2e/ai-provider.spec.ts:230:1 › switches provider from the menu and keeps both keys (53.1s)
+  ✓   6 [chromium] › e2e/database-backup.spec.ts:133:1 › exports a PDF and record without any API keys, then restores them with local keys intact (47.1s)
+  ✓   7 [chromium] › e2e/database-backup.spec.ts:154:1 › keeps PDF bytes, records and keys after truncated and invalid backups (42.8s)
+  ✓   8 [chromium] › e2e/database-backup.spec.ts:179:1 › clears documents and records only after confirmation and retains every selected key (50.7s)
+  ✓   9 [chromium] › e2e/duplicate-documents.spec.ts:24:1 › excludes an identical file on upload with a notification (26.6s)
+  ✓  10 [chromium] › e2e/google-drive-auto-sync.spec.ts:11:1 › does not start Google OAuth from automatic sync (34.6s)
+  ✓  11 [chromium] › e2e/google-drive-auto-sync.spec.ts:24:1 › shows reconnect action only inside the app (48.9s)
+  ✓  12 [chromium] › e2e/google-drive-auto-sync.spec.ts:45:1 › shows the Google Drive API error in sync details (30.7s)
+  ✓  13 [chromium] › e2e/openai-api-key.spec.ts:5:1 › blocks uploads after quota exhaustion until a replacement key passes validation (45.9s)
+
+  13 passed (9.6m)

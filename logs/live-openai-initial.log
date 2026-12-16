@@ -1,0 +1,3 @@
+PASS: dedicated key verified through the OpenAI API and upload became available.
+PASS: rejected replacement leaves the previous verified key usable.
+Incomplete live smoke stage: live extraction and UI result (TimeoutError).

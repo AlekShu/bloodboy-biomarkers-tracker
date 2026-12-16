@@ -1,0 +1,2 @@
+PASS: fresh PDF parsed and confirmed without SubtleCrypto.
+PASS: identical re-upload is excluded without a second model request or extra document.

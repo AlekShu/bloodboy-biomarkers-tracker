@@ -1,0 +1,4 @@
+PASS: dedicated key verified through the OpenAI API and upload became available.
+PASS: rejected replacement leaves the previous verified key usable.
+Live OpenAI extraction HTTP 200
+PASS: live API extracted Glucose from the synthetic PDF and the result appeared in the UI.

@@ -1,0 +1,14 @@
+
+> Bloodboy@0.1.0 e2e
+> playwright test e2e/duplicate-documents.spec.ts --workers=1 --timeout=90000 --trace=on --output=/home/alek/.spur/session-artifacts/bb-030c/pr-16-qa-0abcb47/non-loopback-results
+
+
+Running 1 test using 1 worker
+
+(node:755132) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:755132) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/duplicate-documents.spec.ts:24:1 › excludes an identical file on upload with a notification (45.0s)
+
+  1 passed (52.7s)

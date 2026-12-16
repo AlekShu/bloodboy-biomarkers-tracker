@@ -1,0 +1,13 @@
+Chromium 147.0.7727.15
+Captured before-onboarding-desktop
+Captured before-key-settings-desktop
+Captured after-onboarding-desktop
+Captured after-key-settings-desktop
+Captured before-onboarding-mobile
+Captured before-key-settings-mobile
+Captured after-onboarding-mobile
+Captured after-key-settings-mobile
+Captured manual-document-before-import
+Captured manual-document-after-invalid-import
+Captured manual-clear-confirmation
+PASS: JSON download excludes API key; truncated import and reset cancellation preserve the seeded PDF.

@@ -1,0 +1,35 @@
+
+> Bloodboy@0.1.0 build
+> vite build
+
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+vite v6.4.0 building for production...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+transforming...
+Browserslist: browsers data (caniuse-lite) is 14 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 4850 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/services/db.service.ts is dynamically imported by /home/alek/.spur/worktrees/bloodboy/bb-030c/src/components/BiomarkerMergeModal/BiomarkerMergeModal.tsx but also statically imported by /home/alek/.spur/worktrees/bloodboy/bb-030c/src/components/DocumentConfirmation/DocumentConfirmation.tsx, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/hooks/useCancelUnapproved.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/hooks/useExportStatus.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/appSettings/appSettings.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/biomarkerConfig/biomarkerConfig.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/biomarkerConfig/biomarkerConfig.utils.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/biomarkerRecord/biomarkerRecord.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/blockedMerge/blockedMerge.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/blockedMerge/blockedMerge.utils.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/document/document.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/formula/formula.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/savedFilter/savedFilter.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/unit/unit.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/unit/unit.utils.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/user/user.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/models/verifiedConversion/verifiedConversion.hooks.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/services/index.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/db/utils/exportStatus.utils.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/googleDrive/googleDriveBackup.service.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/testing/e2e.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/utils/exportData.ts, /home/alek/.spur/worktrees/bloodboy/bb-030c/src/utils/importData.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+dist/index.html                           3.79 kB │ gzip:     1.28 kB
+dist/assets/user-3-C7NR_q1R.png          15.27 kB
+dist/assets/user-2-IZFo_WyT.png          15.54 kB
+dist/assets/user-1-CuHIS5iK.png          19.28 kB
+dist/assets/index-C3vzjjkB.css          214.24 kB │ gzip:    37.41 kB
+dist/assets/node.browser-DKuK5rVQ.js      0.32 kB │ gzip:     0.27 kB │ map:      1.45 kB
+dist/assets/node.browser-DafSCBNa.js      1.86 kB │ gzip:     0.74 kB │ map:      6.47 kB
+dist/assets/index-B5qdCmAl.js         5,156.56 kB │ gzip: 1,391.54 kB │ map: 19,491.71 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4m 1s
+
+> Bloodboy@0.1.0 postbuild
+> node scripts/build-data-entry.mjs
+

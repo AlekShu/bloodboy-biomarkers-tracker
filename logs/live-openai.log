@@ -1,0 +1,6 @@
+PASS: dedicated key verified through the OpenAI API and upload became available.
+Incomplete live smoke stage: rejected OpenAI key rotation (Error).
+PASS: dedicated key verified through the OpenAI API and upload became available.
+PASS: rejected replacement leaves the previous verified key usable.
+Live OpenAI extraction HTTP 200
+PASS: live API extracted the synthetic value 90, and the confirmed PDF was saved in Files.
